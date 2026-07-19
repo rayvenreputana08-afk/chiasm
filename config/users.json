@@ -1,0 +1,62 @@
+{
+    "admin": {
+        "email": "admin@example.com",
+        "password": "$2y$10$np.ZI.26jR/6mF6qja5vdecDa5SI.AlxX0vc7H8/t.lycCqtY0POW",
+        "role": "admin",
+        "created_at": "2026-06-10 15:44:01"
+    },
+    "nurse": {
+        "email": "nurse@example.com",
+        "password": "$2y$10$EkXcSKYly/Qzf3JsSpwssucqIrdSb8qxCSDkRqNr06kULoRz.szSm",
+        "role": "nurse",
+        "created_at": "2026-06-10 15:44:01"
+    },
+    "bhw": {
+        "email": "bhw@example.com",
+        "password": "$2y$10$waaCTSQLKNcdMN3olmKkaOVJbecGo09yzpaYVm2BJdzppt4xMop52",
+        "role": "bhw",
+        "created_at": "2026-06-10 15:44:01"
+    },
+    "ianibanez": {
+        "email": "ian09460914834@gmail.com",
+        "password": "$2y$10$zWg0KD4Wc1zNo479z.bpkODxQRKq2xsOXUdXtDDkbUFbsPZin1ToO",
+        "role": "bhw",
+        "created_at": "2026-06-10 15:54:11"
+    },
+    "patient": {
+        "email": "patient@example.com",
+        "password": "$2y$10$sTLVr.MQTbURrUVag88A7eTK3zRfyfS6/rLSh1bKwAuZYd.MddpOm",
+        "role": "patient",
+        "created_at": "2026-07-09 05:29:56"
+    },
+    "jamson": {
+        "email": "jamson1174@gmail.com",
+        "password": "$2y$10$kmqXvNZc1nmHmZPSe2cRbuzNhYNsbmoWk/wcBeQQ9vVtbqvU6zwV.",
+        "role": "bhw",
+        "created_at": "2026-07-09 05:29:56"
+    },
+    "jack": {
+        "email": "ian@gmail.com",
+        "password": "$2y$10$WY1/b4VLoT4gURd/iQgalutZ2v8T3ZGBy2btu1yVh4R7KhyQh1RZC",
+        "role": "bhw",
+        "created_at": "2026-07-09 05:37:31"
+    },
+    "ianibanes": {
+        "email": "ian1@gmail.com",
+        "password": "$2y$10$iBi9SjXjyTjIJxCqVFciAOKboECCHljF6FkETleG6jwp3EE.Qg8Re",
+        "role": "bhw",
+        "created_at": "2026-07-09 06:48:07"
+    },
+    "ianibanes1": {
+        "email": "ian12@gmail.com",
+        "password": "$2y$10$ggWx/6cCrjV0G9AfI6Cjuu4PAi3038KDDf8GFP1PdvdfxytKeOxiG",
+        "role": "patient",
+        "created_at": "2026-07-09 06:53:39"
+    },
+    "kera": {
+        "email": "ian1111@gmail.com",
+        "password": "$2y$10$Ib1gmshygrByV8tfatqy0uhGwTx2P4m21a6OPX9VX1k90uWvzaHZa",
+        "role": "patient",
+        "created_at": "2026-07-16 04:41:29"
+    }
+}

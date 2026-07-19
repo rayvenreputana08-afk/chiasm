@@ -1,0 +1,81 @@
+:root {
+  --surface: rgba(255,255,255,0.96);
+  --text: #1f2937;
+  --muted: #6b7280;
+}
+
+body {
+  font-size: 0.98rem;
+}
+
+.card,
+.table-responsive,
+.form-control,
+.form-select,
+.btn {
+  border-radius: 0.8rem;
+}
+
+.card {
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(44, 122, 123, 0.2);
+  border-color: #2c7a7b;
+}
+
+.offline-draft-status {
+  position: sticky;
+  top: 0.75rem;
+  z-index: 20;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 12px;
+  }
+
+  .navbar-brand small {
+    display: none !important;
+  }
+
+  .topbar .nav {
+    gap: 0.35rem;
+  }
+
+  .topbar .nav-link {
+    min-width: auto;
+    max-width: none;
+    width: auto;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+  }
+
+  .card-header,
+  .card-body {
+    padding: 0.9rem;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .btn {
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+
+  .d-flex.gap-2 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-label {
+    font-weight: 600;
+  }
+}

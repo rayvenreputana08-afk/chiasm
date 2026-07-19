@@ -1,0 +1,13 @@
+    </div><!-- End main-content -->
+    
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('<?php echo $base_path; ?>sw.js').catch(function () {});
+            });
+        }
+    </script>
+    <script src="<?php echo $base_path; ?>assets/js/offline-forms.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
